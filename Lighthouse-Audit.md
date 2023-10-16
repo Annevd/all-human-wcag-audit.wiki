@@ -34,3 +34,16 @@ background-color: white; color: black;
 ```
 
 ## Goede uitkomsten
+
+Hieronder een tiental van de (27) passed audits
+
+* Image elements have `[alt]` attributes
+* Form elements have associated labels
+* `<frame>` or `<iframe>` elements have a title
+* `[id]` attributes on active, focusable elements are unique
+* `button, link,` and `menuitem` elements have accessible names
+* `[role]` values are valid
+* Skip links are focusable
+* Heading elements appear in a sequentially-descending order
+* No element has a `[tabindex]` value greater than 0
+* Links are distinguishable without relying on color
