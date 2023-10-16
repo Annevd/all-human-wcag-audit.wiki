@@ -13,7 +13,7 @@ Uit deze test is eigenlijk maar 1 probleem gekomen die op meerdere elementen van
 * **Background and foreground colors do not have a sufficient contrast ratio.**
 
 Dit betekent dat op al die elementen de achtergrondkleur en de voorgrondkleur niet genoeg contrast hebben.
-In dit geval gaat dat over de kleuren rood en wit.
+In dit geval gaat dat over de kleuren rood en wit. Zorg ervoor dat het kleurcontrast minimaal 4.5:1 voor kleine tekst en 3:1 voor grote tekst.
 
 ![Schermafbeelding 2023-10-16 114451](https://github.com/Annevd/all-human-wcag-audit/assets/144004647/6a7435fa-b9d4-42dd-963e-fc55232527ea)
 
