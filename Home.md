@@ -2,5 +2,5 @@ Welcome to the all-human-wcag-audit wiki!
 
 Voor deze deeltaak ga ik de website van mijn [lokale atletiek club](https://www.acwaterland.nl/) testen op toegankelijkheid. Hiervoor doe ik een lighthouse test en een aantal handmatige tests.
 
-* [Ligthouse test](https://github.com/Annevd/all-human-wcag-audit/wiki/Lighthouse-Test)
-* 
+* [Lighthouse Audit](https://github.com/Annevd/all-human-wcag-audit/wiki/Lighthouse-Test)
+* [Handmatige tests](https://github.com/Annevd/all-human-wcag-audit/wiki/Handmatige-tests)
