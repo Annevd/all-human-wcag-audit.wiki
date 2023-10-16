@@ -1,0 +1,33 @@
+# Lighthouse Audit
+
+Lighthouse is een geautomatiserde test die je in een Chrome browser kan uitvoeren.
+De lighthouse audit ga ik uitvoeren op de website van mijn [lokale atletiek club](https://www.acwaterland.nl/).
+
+## Resultaat:
+
+![Schermafbeelding 2023-10-16 113103](https://github.com/Annevd/all-human-wcag-audit/assets/144004647/e0e890b3-cd34-4281-b478-d5016359293d)
+
+## Problemen:
+
+Uit deze test is eigenlijk maar 1 probleem gekomen die op meerdere elementen van toepassing is.
+* Background and foreground colors do not have a sufficient contrast ratio.
+
+Dit betekent dat op al die elementen de achtergrondkleur en de voorgrondkleur niet genoeg contrast hebben.
+In dit geval gaat dat over de kleuren rood en wit.
+
+![Schermafbeelding 2023-10-16 114451](https://github.com/Annevd/all-human-wcag-audit/assets/144004647/6a7435fa-b9d4-42dd-963e-fc55232527ea)
+
+Zoals te zien is in de screenshot hierboven voldoet hij niet aan de meerderheid van de tests. Vooral bij kleine tekst is het moeilijk te lezen.
+
+## Oplossing:
+
+Dit zou je kunnen oplossen door een donkerdere rood te gebruiken zoals 
+```CSS
+background-color: #AB1313;
+/*of*/
+color: #AB1313;
+```
+Omdat de huidige rode kleur wel de kleur van het logo is, kan je ervoor kiezen om het rode helemaal weg te halen en gebruik te maken van zwarte en witte kleuren. Voor de navigatie bijvoorbeeld 
+```CSS
+background-color: white; color: black;
+```
