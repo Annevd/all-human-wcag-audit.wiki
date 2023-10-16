@@ -32,3 +32,5 @@ Omdat de huidige rode kleur wel dé kleur van het logo is, kan je er ook voor ki
 ```CSS
 background-color: white; color: black;
 ```
+
+## Goede uitkomsten
