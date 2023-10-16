@@ -35,15 +35,32 @@ background-color: white; color: black;
 
 ## Goede uitkomsten
 
-Hieronder een tiental van de (27) passed audits
+Hieronder de passed audits
 
+* `[aria-*]` attributes match their roles
+* `[aria-hidden="true"]` is not present on the document `<body>`
+* `[role]s` have all required `[aria-*]` attributes
+* `[aria-*]` attributes have valid values
+* `[aria-*]` attributes are valid and not misspelled
+* ARIA IDs are unique
 * Image elements have `[alt]` attributes
+* Input buttons have discernible text
+* `[user-scalable="no"]` is not used in the `<meta name="viewport">` element and the `[maximum-scale]` attribute is not less than 5.
 * Form elements have associated labels
 * `<frame>` or `<iframe>` elements have a title
 * `[id]` attributes on active, focusable elements are unique
 * `button, link,` and `menuitem` elements have accessible names
+* `[aria-hidden="true"]` elements do not contain focusable descendents
 * `[role]` values are valid
+* Document has a `<title>` element
+* `<html>` element has a `[lang]` attribute
+* `<html>` element has a valid value for its `[lang]` attribute
 * Skip links are focusable
 * Heading elements appear in a sequentially-descending order
 * No element has a `[tabindex]` value greater than 0
 * Links are distinguishable without relying on color
+* Links have a discernible name
+* Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`)
+* List items (`<li>`) are contained within `<ul>`, `<ol>` or `<menu>` parent elements
+* Values assigned to `role=""` are valid ARIA roles
+* Image elements do not have `[alt]` attributes that are redundant text.
