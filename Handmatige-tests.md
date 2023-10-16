@@ -44,6 +44,8 @@ Bij het inschrijven voor de ACW nieuwsbrief wordt het voorbeeld e-mailadres voor
 
 Alle links behalve de links op de navigatie hebben een underline om aan te geven dat deze klikbaar zijn. Om bij de navigatie nog steeds duidelijk te maken dat de links klikbaar zijn is er wel een hover aanwezig, zoals te zien in de screenshot bij het keyboard onderzoek. Zoals toen al beschreven kan deze wat beter uitgevoerd worden zodat het beter leesbaar is. Bijvoorbeeld door de originele tekst en achtergrond-kleur om te wisselen.
 
+Voor een touchscreen daarentegen heeft een hover geen zin. Het is dan niet duidelijk of een button of link klikbaar is of niet.
+
 ## Headings & landmarks
 
 De pagina heeft een goede h1-h6 structuur. Er is één h1 element, daarna opvolgend meerdere h2 elementen en in de agenda h3 elementen. De screenreader leest deze ook voor voor elke heading die er staat d.m.v "kopniveau 1, 'heading'", "kopniveau 2, 'heading'", etc. Er wordt gebruik gemaakt van semantische HTML bijvoorbeeld door een `<nav>, <main>` en `<footer>.`
