@@ -9,25 +9,26 @@ De lighthouse audit ga ik uitvoeren op de website van mijn [lokale atletiek club
 
 ## Problemen:
 
-Uit deze test is eigenlijk maar 1 probleem gekomen die op meerdere elementen van toepassing is.
-* Background and foreground colors do not have a sufficient contrast ratio.
+Uit deze test is eigenlijk maar 1 probleem gekomen die op meerdere elementen van toepassing is:
+* **Background and foreground colors do not have a sufficient contrast ratio.**
 
 Dit betekent dat op al die elementen de achtergrondkleur en de voorgrondkleur niet genoeg contrast hebben.
 In dit geval gaat dat over de kleuren rood en wit.
 
 ![Schermafbeelding 2023-10-16 114451](https://github.com/Annevd/all-human-wcag-audit/assets/144004647/6a7435fa-b9d4-42dd-963e-fc55232527ea)
 
-Zoals te zien is in de screenshot hierboven voldoet hij niet aan de meerderheid van de tests. Vooral bij kleine tekst is het moeilijk te lezen.
+Ik heb de gebruikte kleuren in een color contrast analyzer gestopt waar bovenstaande resultaat uitkwam.
+Zoals te zien voldoet het niet aan de meerderheid van de tests. Vooral bij kleine tekst is het moeilijk te lezen.
 
 ## Oplossing:
 
-Dit zou je kunnen oplossen door een donkerdere rood te gebruiken zoals 
+Dit zou je kunnen oplossen door een donkerdere rood te gebruiken als achtergrond voor witte tekst of als tekst kleur op een witte achtergrond zoals:
 ```CSS
 background-color: #AB1313;
 /*of*/
 color: #AB1313;
 ```
-Omdat de huidige rode kleur wel de kleur van het logo is, kan je ervoor kiezen om het rode helemaal weg te halen en gebruik te maken van zwarte en witte kleuren. Voor de navigatie bijvoorbeeld 
+Omdat de huidige rode kleur wel dé kleur van het logo is, kan je er ook voor kiezen om de rode achtergronden en teksten helemaal weg te halen en gebruik te maken van zwarte en witte kleuren. Voor de navigatie bijvoorbeeld:
 ```CSS
 background-color: white; color: black;
 ```
