@@ -19,8 +19,19 @@ In onderstaande screenshots is te zien hoe de "meer informatie" knop eruit ziet 
 
 ## Screenreader
 
+Als eerste heb ik gecontroleerd of alle foto's een alt attribuut gebruikte. Op deze pagina hebben alle foto's een lege waarde omdat de foto's in dit geval er alleen zijn voor de sier en geen echte toevoeging hebben. Door de alt leeg te laten, ( ```alt=""```), leest de screenreader het niet voor.
 
+Vervolgens heb ik een screenreader gebruikt om hem op de website uit te testen. 
+De screenreader die ik heb gebruikt is de ingebouwde verteller van windows op de default settings.
 
+![Schermafbeelding 2023-10-16 154526](https://github.com/Annevd/all-human-wcag-audit/assets/144004647/a66bd180-dc16-41fb-98c0-8cc73eb428b8)
+
+Wat mij is opgevallen is dat hij voor elke link duidelijk aangeeft dat het een link is door vooraf "koppeling" voor te lezen. Hetzelfde voor headings, daar leest de screenreader bijvoorbeeld "kopniveau 1" voor, voordat het de heading zelf voorleest. Zoals ik eerder al geschreven heb leest de screenreader niet de foto's voor, omdat deze een lege value hebben en er alleen voor presentatie staan.
+
+elke kop: kopniveau 1
+elke link: koppeling
+okt is niet duidelijk oktober
+foto's worden niet voorgelezen
 
 ## Interactive elements
 
